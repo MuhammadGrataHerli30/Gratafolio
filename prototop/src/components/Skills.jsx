@@ -6,9 +6,9 @@ const Skills = () => {
   
   const hardSkills = [
     { name: "HTML & CSS", percentage: 92, color: "#e44d26" },
-    { name: "JavaScript", percentage: 78, color: "#f7df1e" },
-    { name: "React", percentage: 75, color: "#61dafb" },
-    { name: "Flutter", percentage: 68, color: "#02569b" },
+    { name: "JavaScript", percentage: 65, color: "#f7df1e" },
+    { name: "React", percentage: 60, color: "#61dafb" },
+    { name: "Flutter", percentage: 60, color: "#02569b" },
     { name: "UI / UX Design", percentage: 70, color: "#ff6b6b" },
     { name: "Figma", percentage: 72, color: "#a259ff" }
   ];
@@ -80,11 +80,6 @@ const Skills = () => {
       </div>
 
       {/* Quotes / Motto */}
-      <div className="skill-quote animate-on-scroll">
-        <span className="quote-icon">"</span>
-        <p>Kode yang baik adalah kode yang bisa dipahami oleh manusia</p>
-        <span className="quote-icon">"</span>
-      </div>
     </section>
   );
 };

@@ -64,6 +64,7 @@
   background: rgba(255, 255, 255, 0.05);
   border-radius: 15px;
   padding: 25px;
+  display: flex;
 }
 
 .contact-item {
@@ -99,4 +100,45 @@
     flex-direction: column;
     gap: 5px;
   }
+  
+}
+
+.profile-content {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.profile-image {
+    flex: 0 0 250px; /* Lebar tetap untuk foto */
+    text-align: center;
+}
+
+.foto-profil {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 50%; /* Membuat foto berbentuk lingkaran */
+    object-fit: cover;
+    aspect-ratio: 1 / 1; /* Memastikan proporsi kotak */
+    border: 4px solid #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.foto-profil:hover {
+    transform: scale(1.02);
+}
+
+/* Untuk tampilan mobile */
+@media (max-width: 768px) {
+    .profile-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .profile-image {
+        flex: 0 0 auto;
+        margin-bottom: 1rem;
+    }
 }

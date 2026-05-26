@@ -96,12 +96,7 @@ const Hero = () => {
                   </div>
                 </div>
               </div>
-              
-              {/* Bola mainan */}
-              <div className="toy-ball">
-                <div className="ball"></div>
-                <div className="ball-string"></div>
-              </div>
+            
               
               {/* Hati yang keluar */}
               <div className="hearts">

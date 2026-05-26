@@ -1,4 +1,5 @@
 import './Profile.css';
+import fotoProfil from '../assets/grata.jpeg'; // Sesuaikan path dengan lokasi foto Anda
 
 const Profile = () => {
     return (
@@ -9,6 +10,15 @@ const Profile = () => {
             </div>
 
             <div className="profile-content">
+                {/* Tambahan div untuk foto profil */}
+                <div className="profile-image">
+                    <img 
+                        src={fotoProfil} 
+                        alt="Muhammad Grata Herli"
+                        className="foto-profil"
+                    />
+                </div>
+
                 <div className="profile-info">
                     <h3>INFORMASI PRIBADI</h3>
                     <div className="info-grid">
@@ -45,14 +55,14 @@ const Profile = () => {
                 <div className="about-me">
                     <h3>TENTANG SAYA</h3>
                     <p>
-                        Nama gue <strong>Muhammad Grata Herli</strong>. Keseharian gue sekarang duduk di bangku SMK jurusan
-                        Pengembangan Perangkat Lunak. Buat gue, ngoding tuh bukan cuma ngetik baris-baris perintah doang —
+                        Nama saya <strong>Muhammad Grata Herli</strong>. Keseharian saya sekarang duduk di bangku SMK jurusan
+                        Pengembangan Perangkat Lunak. Buat saya, ngoding tuh bukan cuma ngetik baris-baris perintah doang —
                         tapi kayak seni nyusun logika biar bisa ngomong sama mesin.
                     </p>
                     <p>
-                        Gue percaya setiap website punya ceritanya masing-masing. Tugas seorang developer tuh
-                        nerjemahin ide jadi pengalaman digital yang berasa. Gue terus belajar, cobain hal-hal baru,
-                        dan nyusun alur. Bukan buat jadi yang paling hebat, tapi buat jadi versi terbaik dari diri gue sendiri.
+                        Saya percaya setiap website punya ceritanya masing-masing. Tugas seorang developer tuh
+                        nerjemahin ide jadi pengalaman digital yang berasa. Saya terus belajar, cobain hal-hal baru,
+                        dan nyusun alur. Bukan buat jadi yang paling hebat, tapi buat jadi versi terbaik dari diri saya sendiri.
                     </p>
                 </div>
             </div>

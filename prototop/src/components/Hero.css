@@ -370,7 +370,7 @@
 .nose {
   width: 18px;
   height: 14px;
-  background: #e91e63;
+  background: #7b7b7b;
   border-radius: 50%;
   position: absolute;
   top: 85px;
@@ -392,31 +392,10 @@
 .mouth-line {
   width: 20px;
   height: 2px;
-  background: #ff9800;
+  background: #000000;
   position: absolute;
   top: 5px;
   left: 10px;
-}
-
-.mouth-smile {
-  width: 12px;
-  height: 8px;
-  border: 2px solid #ff9800;
-  border-top: none;
-  position: absolute;
-  top: 5px;
-}
-
-.mouth-smile.left {
-  left: -5px;
-  border-radius: 0 0 0 10px;
-  transform: rotate(5deg);
-}
-
-.mouth-smile.right {
-  right: -5px;
-  border-radius: 0 0 10px 0;
-  transform: rotate(-5deg);
 }
 
 /* Kumis */

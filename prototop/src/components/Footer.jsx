@@ -16,13 +16,6 @@ const Footer = () => {
           <a href="#pendidikan">Pendidikan</a>
           <a href="#galeri">Galeri</a>
         </div>
-
-        <div className="footer-social">
-          <a href="#" className="social-icon">📧</a>
-          <a href="#" className="social-icon">📱</a>
-          <a href="#" className="social-icon">📷</a>
-          <a href="#" className="social-icon">🐙</a>
-        </div>
       </div>
       
       <div className="footer-bottom">
